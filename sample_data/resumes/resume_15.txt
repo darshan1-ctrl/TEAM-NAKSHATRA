@@ -1,0 +1,21 @@
+NAME: Missing Experience Candidate
+EMAIL: candidate15@example.com
+PHONE: +91-98765-43223
+EXPERIENCE: [NOT SPECIFIED]
+SKILLS: Python, FastAPI, PostgreSQL, Docker, Git, OpenAI API, Hugging Face, LangChain
+
+PROFESSIONAL SUMMARY:
+Backend engineer with FastAPI and LLM skills. Years of experience not specified in resume.
+
+WORK EXPERIENCE:
+Backend Developer | StartupXYZ
+- Developed FastAPI REST APIs with PostgreSQL
+- Integrated Hugging Face models for text classification
+- Docker containerization, Git version control
+- (Employment dates not specified)
+
+EDUCATION:
+B.Tech IT, Delhi Technological University
+
+PROJECTS:
+ML Model Serving: FastAPI wrapper for transformer models with batching support.

@@ -1,0 +1,28 @@
+NAME: Arjun Sharma
+EMAIL: candidate01@example.com
+PHONE: +91-98765-43210
+EXPERIENCE: 4 years
+SKILLS: Python, FastAPI, PostgreSQL, Docker, Git, OpenAI API, LangChain, Redis, Kubernetes, asyncio, pytest
+
+PROFESSIONAL SUMMARY:
+Backend engineer with 4 years experience building scalable APIs and integrating LLMs into production systems. Led migration from Flask to FastAPI reducing latency by 40%.
+
+WORK EXPERIENCE:
+Senior Backend Engineer | TechCorp Solutions | 2021-Present
+- Designed and maintained 15+ REST APIs using FastAPI serving 100K+ daily requests
+- Integrated GPT-4 and Llama-2 via LangChain for document Q&A feature
+- Optimized PostgreSQL queries reducing p95 latency from 800ms to 120ms
+- Containerized microservices with Docker, deployed on GKE using Helm charts
+- Implemented CI/CD pipelines with GitHub Actions (test, build, deploy)
+
+Backend Developer | StartupXYZ | 2019-2021
+- Built REST APIs with Flask and SQLAlchemy for fintech platform
+- Designed database schema for transaction processing system
+- Automated deployment with Docker Compose and Ansible
+- Wrote comprehensive unit and integration tests (pytest, 85% coverage)
+
+EDUCATION:
+B.Tech Computer Science, IIT Delhi (2019)
+
+PROJECTS:
+RAG-based Knowledge Base: Built internal tool using FastAPI, Pinecone, and OpenAI embeddings for semantic search across 50K documents. Reduced support ticket resolution time by 60%.

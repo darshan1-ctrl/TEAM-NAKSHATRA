@@ -1,0 +1,25 @@
+NAME: Meera Joshi
+EMAIL: candidate08@example.com
+PHONE: +91-98765-43217
+EXPERIENCE: 3 years
+SKILLS: Python, FastAPI, MongoDB, Docker, Git, OpenAI API, LangChain, Redis
+
+PROFESSIONAL SUMMARY:
+Backend engineer with FastAPI and LLM experience but uses MongoDB instead of SQL. No Kubernetes or production LLM deployment experience.
+
+WORK EXPERIENCE:
+Backend Engineer | ChatBot Co | 2021-Present
+- Built chatbot backend with FastAPI, MongoDB, WebSocket support
+- Integrated OpenAI API for conversational flows
+- Used LangChain for prompt management and chaining
+- Containerized with Docker, deployed on Heroku
+
+Junior Developer | CodeCraft | 2020-2021
+- Developed REST APIs with FastAPI and MongoDB
+- Learned Docker basics, Git workflows
+
+EDUCATION:
+B.Tech IT, SRM University (2020)
+
+PROJECTS:
+Customer Support Bot: FastAPI + MongoDB + OpenAI GPT-3.5 for automated ticket resolution.

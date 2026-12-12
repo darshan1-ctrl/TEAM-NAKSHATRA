@@ -1,0 +1,27 @@
+NAME: Priya Nair
+EMAIL: candidate02@example.com
+PHONE: +91-98765-43211
+EXPERIENCE: 3 years
+SKILLS: Python, FastAPI, SQLAlchemy, PostgreSQL, Docker, Git, Hugging Face Transformers, LangChain, Celery, Redis, pytest
+
+PROFESSIONAL SUMMARY:
+AI-focused backend engineer with 3 years building ML-powered APIs. Expertise in RAG pipelines, vector databases, and production LLM deployment.
+
+WORK EXPERIENCE:
+AI Backend Engineer | DataMind AI | 2022-Present
+- Developed FastAPI services for LLM inference (GPT-3.5, Mistral-7B) with streaming responses
+- Built RAG pipeline with LangChain, ChromaDB, and sentence-transformers
+- Implemented async task processing with Celery and Redis for batch LLM jobs
+- Optimized embedding generation reducing cost by 35% via caching
+- Set up monitoring with Prometheus/Grafana for LLM latency and token usage
+
+Software Engineer | CloudNine Systems | 2020-2022
+- Maintained Python microservices (FastAPI, PostgreSQL) for SaaS platform
+- Wrote database migrations with Alembic, implemented connection pooling
+- Dockerized services, managed deployments on AWS ECS
+
+EDUCATION:
+M.Tech Data Science, IIIT Bangalore (2020)
+
+PROJECTS:
+Semantic Code Search: Fine-tuned CodeBERT embeddings for internal codebase search. Built FastAPI wrapper with 50ms p99 latency.

@@ -1,0 +1,20 @@
+NAME: Missing Email Candidate
+EMAIL: [NOT PROVIDED]
+PHONE: +91-98765-43222
+EXPERIENCE: 3 years
+SKILLS: Python, FastAPI, PostgreSQL, Docker, Git, OpenAI API, LangChain
+
+PROFESSIONAL SUMMARY:
+Backend engineer with 3 years FastAPI and LLM experience. Contact email not provided.
+
+WORK EXPERIENCE:
+Backend Engineer | TechStart | 2021-Present
+- Built FastAPI services with PostgreSQL
+- Integrated OpenAI API for text generation
+- Docker deployment, Git workflows
+
+EDUCATION:
+B.Tech CSE, University of Mumbai (2021)
+
+PROJECTS:
+API Gateway: FastAPI gateway for microservices with rate limiting.

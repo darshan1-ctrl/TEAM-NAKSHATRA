@@ -1,0 +1,25 @@
+NAME: Rajesh Kumar
+EMAIL: candidate17@example.com
+PHONE: +91-98765-43225
+EXPERIENCE: 5 years
+SKILLS: Retail Management, Inventory Control, POS Systems, Team Leadership, Customer Service, Staff Training, Sales Forecasting, Microsoft Office
+
+PROFESSIONAL SUMMARY:
+Retail Store Manager with 5 years experience in operations, team management, and sales. No technical/software engineering background.
+
+WORK EXPERIENCE:
+Store Manager | BigBazaar Retail | 2019-Present
+- Managed 30+ staff across multiple departments
+- Oversaw inventory worth Rs 2Cr, reduced shrinkage by 15%
+- Implemented new POS system, trained team of 25
+- Achieved 120% sales target for 3 consecutive quarters
+
+Assistant Manager | Reliance Trends | 2017-2019
+- Supervised floor operations, visual merchandising
+- Handled customer escalations, staff scheduling
+
+EDUCATION:
+MBA Retail Management, Symbiosis (2017)
+
+PROJECTS:
+Store Layout Optimization: Redesigned floor plan improving customer flow and increasing average basket size by 8%.

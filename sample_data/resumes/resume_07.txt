@@ -1,0 +1,25 @@
+NAME: Karthik Iyer
+EMAIL: candidate07@example.com
+PHONE: +91-98765-43216
+EXPERIENCE: 4 years
+SKILLS: Python, Flask, PostgreSQL, Docker, Git, REST APIs, SQLAlchemy, pytest
+
+PROFESSIONAL SUMMARY:
+Backend engineer with 4 years experience in Python web development. Strong in Flask and SQL but no FastAPI or LLM experience.
+
+WORK EXPERIENCE:
+Senior Backend Developer | E-Commerce Plus | 2020-Present
+- Maintained Flask-based REST APIs for high-traffic e-commerce platform
+- Optimized PostgreSQL with indexing, partitioning for 50M+ rows
+- Dockerized applications, deployed on AWS ECS
+- Implemented caching with Redis, reduced DB load by 60%
+
+Backend Developer | StartupHub | 2018-2020
+- Built internal tools with Flask, SQLAlchemy, MySQL
+- Wrote unit tests, set up Jenkins CI pipeline
+
+EDUCATION:
+B.E. Computer Science, Anna University (2018)
+
+PROJECTS:
+Inventory Management API: Flask REST API with PostgreSQL for warehouse operations.

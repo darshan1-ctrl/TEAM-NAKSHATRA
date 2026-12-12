@@ -1,0 +1,25 @@
+NAME: Karan Mehta
+EMAIL: candidate20@example.com
+PHONE: +91-98765-43228
+EXPERIENCE: 2 years
+SKILLS: Graphic Design, Adobe Photoshop, Illustrator, Figma, UI/UX Design, Branding, Typography, HTML/CSS (basic)
+
+PROFESSIONAL SUMMARY:
+Graphic Designer with 2 years in visual design and branding. Basic HTML/CSS only - no backend, Python, or API development experience.
+
+WORK EXPERIENCE:
+Graphic Designer | Creative Agency | 2022-Present
+- Designed brand identities, marketing collateral for 20+ clients
+- Created UI mockups in Figma for web/mobile apps
+- Collaborated with developers on design handoff
+- Basic HTML/CSS for landing page prototyping
+
+Junior Designer | DesignStudio | 2021-2022
+- Social media graphics, brochure design
+- Learned Figma, design systems
+
+EDUCATION:
+B.Des Visual Communication, NID Ahmedabad (2021)
+
+PROJECTS:
+FinTech App Redesign: Complete UI/UX overhaul for mobile banking app. Improved user satisfaction score from 3.2 to 4.6.

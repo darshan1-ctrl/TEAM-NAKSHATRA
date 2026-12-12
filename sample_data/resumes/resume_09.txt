@@ -1,0 +1,25 @@
+NAME: Rohit Malhotra
+EMAIL: candidate09@example.com
+PHONE: +91-98765-43218
+EXPERIENCE: 5 years
+SKILLS: Python, Django, Django REST Framework, PostgreSQL, Docker, Git, Celery, Redis, Kubernetes
+
+PROFESSIONAL SUMMARY:
+Experienced backend engineer with strong Django, SQL, and DevOps skills. No FastAPI or LLM/AI experience.
+
+WORK EXPERIENCE:
+Staff Engineer | Banking Systems Ltd | 2019-Present
+- Lead Django REST Framework APIs for core banking platform
+- Designed complex PostgreSQL schemas with triggers, stored procedures
+- Managed Kubernetes clusters (GKE) for 50+ microservices
+- Implemented event-driven architecture with Celery/RabbitMQ
+
+Senior Developer | FinServe | 2017-2019
+- Built financial APIs with Django, PostgreSQL
+- Automated deployments with Ansible, Docker
+
+EDUCATION:
+M.Tech Software Engineering, IISc Bangalore (2017)
+
+PROJECTS:
+Transaction Processing Engine: Django + PostgreSQL handling 10K TPS with ACID guarantees.

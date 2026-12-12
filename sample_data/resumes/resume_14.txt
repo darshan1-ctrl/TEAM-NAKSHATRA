@@ -1,0 +1,21 @@
+NAME: Missing Phone Candidate
+EMAIL: candidate14@example.com
+PHONE: [NOT PROVIDED]
+EXPERIENCE: 4 years
+SKILLS: Python, FastAPI, PostgreSQL, Docker, Kubernetes, Git, LangChain, Pinecone, Redis
+
+PROFESSIONAL SUMMARY:
+Experienced backend engineer with strong FastAPI, LLM, and K8s skills. Phone number not listed.
+
+WORK EXPERIENCE:
+Senior Backend Engineer | AI Platform Co | 2020-Present
+- Architected LLM-powered APIs with FastAPI
+- Built RAG with LangChain + Pinecone
+- Kubernetes deployment with Helm, ArgoCD
+- Redis for caching and session management
+
+EDUCATION:
+M.Tech CS, IIT Madras (2020)
+
+PROJECTS:
+Vector Search Service: High-performance semantic search with FastAPI and Pinecone.

@@ -1,0 +1,25 @@
+NAME: Missing Skills Candidate
+EMAIL: candidate16@example.com
+PHONE: +91-98765-43224
+EXPERIENCE: 3 years
+SKILLS: [NOT PROVIDED]
+
+PROFESSIONAL SUMMARY:
+Backend engineer with 3 years experience. Skills section not provided - only work history available.
+
+WORK EXPERIENCE:
+Software Engineer | CompanyABC | 2021-Present
+- Worked on backend API development
+- Used Python and databases
+- Deployed applications with containers
+- Version control with Git
+
+Junior Developer | CompanyDEF | 2019-2021
+- Assisted in web application development
+- Database work and API integration
+
+EDUCATION:
+B.E. Computer Science, Pune University (2019)
+
+PROJECTS:
+Various internal projects involving APIs and databases.

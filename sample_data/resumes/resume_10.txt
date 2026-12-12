@@ -1,0 +1,25 @@
+NAME: Divya Krishnan
+EMAIL: candidate10@example.com
+PHONE: +91-98765-43219
+EXPERIENCE: 2 years
+SKILLS: Python, FastAPI, PostgreSQL, SQLAlchemy, Docker, Git, Hugging Face Transformers, pytest
+
+PROFESSIONAL SUMMARY:
+Junior backend engineer with FastAPI, SQL, and basic Hugging Face experience. No LangChain, no production LLM deployment, no Redis/Kubernetes.
+
+WORK EXPERIENCE:
+Backend Developer | AI Startup | 2022-Present
+- Built FastAPI services for model inference (Hugging Face Transformers)
+- Used SQLAlchemy with PostgreSQL for metadata storage
+- Dockerized services, basic CI/CD with GitHub Actions
+- Wrote unit/integration tests with pytest
+
+Intern | Tech Solutions | 2021-2022
+- Assisted in Python script development for data processing
+- Learned Git, Docker basics
+
+EDUCATION:
+B.Tech CSE, Amrita University (2022)
+
+PROJECTS:
+Text Classification API: FastAPI wrapper around BERT model for sentiment analysis.

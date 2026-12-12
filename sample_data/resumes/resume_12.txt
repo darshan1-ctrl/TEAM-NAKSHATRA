@@ -1,0 +1,25 @@
+NAME: Shreya Desai
+EMAIL: candidate12@example.com
+PHONE: +91-98765-43221
+EXPERIENCE: 4 years
+SKILLS: Python, FastAPI, MySQL, Docker, Git, LangChain, Pinecone, OpenAI API, asyncio
+
+PROFESSIONAL SUMMARY:
+Backend engineer with FastAPI, LLM/RAG experience using Pinecone. Uses MySQL instead of PostgreSQL. No Kubernetes, no Redis/Celery.
+
+WORK EXPERIENCE:
+Senior Backend Engineer | KnowledgeBase Inc | 2020-Present
+- Built RAG-powered search API with FastAPI, LangChain, Pinecone
+- Integrated OpenAI embeddings and GPT-4 for answer generation
+- MySQL for user management and analytics
+- Async processing with asyncio/aiohttp for concurrent requests
+
+Backend Developer | DataCorp | 2018-2020
+- Developed REST APIs with Flask, MySQL
+- Migrated to FastAPI in 2019
+
+EDUCATION:
+B.Tech Computer Science, NIT Trichy (2018)
+
+PROJECTS:
+Enterprise Search: FastAPI + Pinecone + GPT-4 for semantic search across internal wikis.

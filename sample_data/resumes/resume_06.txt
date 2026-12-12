@@ -1,0 +1,27 @@
+NAME: Ananya Gupta
+EMAIL: candidate06@example.com
+PHONE: +91-98765-43215
+EXPERIENCE: 2 years
+SKILLS: Python, FastAPI, PostgreSQL, Docker, Git, OpenAI API, LangChain, ChromaDB, Redis, pytest, GitHub Actions, SQLAlchemy
+
+PROFESSIONAL SUMMARY:
+Early-career backend engineer with strong foundations in Python, APIs, and LLM integration. 2 years building production RAG applications.
+
+WORK EXPERIENCE:
+Backend Engineer | InnovateAI | 2022-Present
+- Developed FastAPI microservices for document processing pipeline
+- Built RAG system with LangChain + ChromaDB for legal document analysis
+- Implemented async document parsing (PDF, DOCX) with pdfplumber, python-docx
+- Wrote comprehensive test suite (pytest, 90% coverage)
+- Configured GitHub Actions CI/CD with automated security scanning
+
+Software Engineer Intern | TechMahindra | 2021-2022
+- Assisted in REST API development with Flask and MySQL
+- Learned Docker, Git workflows, and agile practices
+- Built internal dashboard with FastAPI and React
+
+EDUCATION:
+B.Tech Computer Science, BITS Pilani (2022)
+
+PROJECTS:
+Resume Analyzer: FastAPI service that extracts skills, experience from resumes using GPT-4. Deployed on Render with PostgreSQL backend.

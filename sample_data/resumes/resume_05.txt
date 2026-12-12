@@ -1,0 +1,27 @@
+NAME: Vikram Singh
+EMAIL: candidate05@example.com
+PHONE: +91-98765-43214
+EXPERIENCE: 4 years
+SKILLS: Python, FastAPI, PostgreSQL, MongoDB, Docker, Kubernetes, Git, Hugging Face, LangChain, LlamaIndex, Qdrant, asyncio, Prometheus
+
+PROFESSIONAL SUMMARY:
+Backend engineer with 4 years experience in scalable systems and ML ops. Strong in vector databases, LLM fine-tuning pipelines, and cloud-native deployment.
+
+WORK EXPERIENCE:
+ML Platform Engineer | NeuralNet Labs | 2021-Present
+- Built model serving infrastructure with FastAPI, Triton Inference Server
+- Implemented LLM fine-tuning pipeline (LoRA/QLoRA) with Hugging Face Trainer
+- Designed vector search with Qdrant for recommendation engine (10M+ vectors)
+- Automated model deployment with ArgoCD on Kubernetes
+- Implemented observability stack: Prometheus, Grafana, Jaeger tracing
+
+Backend Developer | DataFlow Inc | 2019-2021
+- Built ETL pipelines with Python, Airflow, PostgreSQL
+- Developed REST APIs for data catalog service (FastAPI)
+- Containerized workflows with Docker, deployed on EKS
+
+EDUCATION:
+M.Sc. Computer Science, University of Hyderabad (2019)
+
+PROJECTS:
+Distributed LLM Inference: Implemented tensor parallelism for Llama-3-70B across 4 GPUs. FastAPI gateway with request batching achieving 2x throughput.

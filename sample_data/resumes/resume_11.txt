@@ -1,0 +1,25 @@
+NAME: Amit Patel
+EMAIL: candidate11@example.com
+PHONE: +91-98765-43220
+EXPERIENCE: 3 years
+SKILLS: Python, FastAPI, PostgreSQL, Docker, Git, OpenAI API, LangChain, Kubernetes
+
+PROFESSIONAL SUMMARY:
+Backend engineer with FastAPI, SQL, LLM integration, and K8s. Missing Redis/Celery for async task queues and vector database experience.
+
+WORK EXPERIENCE:
+Backend Engineer | DocumentAI | 2021-Present
+- Developed FastAPI APIs for document processing with GPT-4
+- Used LangChain for document loading, chunking, embedding
+- Deployed on Kubernetes (EKS) with Helm charts
+- PostgreSQL for metadata, S3 for document storage
+
+Developer | CloudApps | 2020-2021
+- Built REST APIs with FastAPI and PostgreSQL
+- Dockerized applications, learned Kubernetes basics
+
+EDUCATION:
+B.E. Computer Engineering, DAIICT (2020)
+
+PROJECTS:
+Contract Analyzer: FastAPI + LangChain + OpenAI for legal clause extraction. Deployed on EKS.

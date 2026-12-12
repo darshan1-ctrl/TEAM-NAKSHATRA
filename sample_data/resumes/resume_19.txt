@@ -1,0 +1,25 @@
+NAME: Neha Agarwal
+EMAIL: candidate19@example.com
+PHONE: +91-98765-43227
+EXPERIENCE: 3 years
+SKILLS: Sales, Business Development, Lead Generation, CRM (Salesforce), Client Relationship Management, Negotiation, Market Research, Cold Calling
+
+PROFESSIONAL SUMMARY:
+Sales Executive with 3 years in B2B software sales. Strong in client-facing roles but no technical implementation experience.
+
+WORK EXPERIENCE:
+Senior Sales Executive | SaaS Solutions Inc | 2021-Present
+- Managed Rs 5Cr annual quota, achieved 115% attainment
+- Built pipeline through cold outreach, referrals, events
+- Demos and presentations to C-level prospects
+- Collaborated with product team on feature feedback
+
+Business Development Associate | CloudTech | 2019-2021
+- Lead qualification, appointment setting
+- Market research for new vertical expansion
+
+EDUCATION:
+BBA Marketing, Christ University (2019)
+
+PROJECTS:
+Enterprise Deal Playbook: Created standardized sales process reducing cycle time by 30%.

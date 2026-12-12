@@ -1,0 +1,27 @@
+NAME: Sneha Reddy
+EMAIL: candidate04@example.com
+PHONE: +91-98765-43213
+EXPERIENCE: 3 years
+SKILLS: Python, FastAPI, PostgreSQL, SQLAlchemy, Docker, Git, OpenAI API, LangChain, Pinecone, Redis, Celery, pytest, GitHub Actions
+
+PROFESSIONAL SUMMARY:
+Full-stack backend engineer specializing in AI/ML integration. 3 years shipping production RAG systems and conversational AI APIs.
+
+WORK EXPERIENCE:
+Backend Engineer (AI) | ConversaAI | 2021-Present
+- Built conversational AI backend with FastAPI, WebSockets for real-time streaming
+- Implemented RAG with LangChain + Pinecone for 100K+ document corpus
+- Designed multi-turn conversation management with context window optimization
+- Set up automated eval pipeline for LLM response quality (pytest + custom metrics)
+- Reduced inference costs 45% via semantic caching with Redis
+
+Junior Backend Developer | WebScale Technologies | 2020-2021
+- Developed REST APIs with FastAPI and PostgreSQL for e-commerce platform
+- Wrote unit/integration tests, configured GitHub Actions CI/CD
+- Assisted in Docker migration from bare-metal deployment
+
+EDUCATION:
+B.Tech Information Technology, VIT Vellore (2020)
+
+PROJECTS:
+AI Code Reviewer: GitHub Action that uses GPT-4 to review PRs. Built with FastAPI, processes 500+ PRs/day across organization.

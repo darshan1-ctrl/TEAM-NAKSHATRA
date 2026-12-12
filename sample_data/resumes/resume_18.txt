@@ -1,0 +1,25 @@
+NAME: Sanjay Patel
+EMAIL: candidate18@example.com
+PHONE: +91-98765-43226
+EXPERIENCE: 4 years
+SKILLS: Civil Engineering, AutoCAD, STAAD Pro, Project Management, Site Supervision, Quantity Surveying, Construction Planning, MS Project
+
+PROFESSIONAL SUMMARY:
+Civil Site Engineer with 4 years in construction project management. No programming or backend development experience.
+
+WORK EXPERIENCE:
+Site Engineer | L&T Construction | 2020-Present
+- Supervised residential project (200+ units), managed 50+ workers
+- Coordinated with architects, contractors, government agencies
+- Monitored quality control, safety compliance
+- Prepared BOQ, rate analysis, billing certification
+
+Junior Engineer | Shapoorji Pallonji | 2018-2020
+- Assisted in high-rise commercial project
+- Material testing, concrete mix design
+
+EDUCATION:
+B.Tech Civil Engineering, NIT Warangal (2018)
+
+PROJECTS:
+Green Building Certification: Led documentation for LEED Gold certification of 50-story commercial tower.

@@ -1,0 +1,27 @@
+NAME: Rahul Verma
+EMAIL: candidate03@example.com
+PHONE: +91-98765-43212
+EXPERIENCE: 5 years
+SKILLS: Python, FastAPI, Django REST Framework, PostgreSQL, MySQL, Docker, Kubernetes, Git, OpenAI API, Anthropic API, LangChain, LlamaIndex, asyncio, aiohttp
+
+PROFESSIONAL SUMMARY:
+Senior backend engineer with 5 years experience. Deep expertise in building high-throughput APIs, LLM integration, and cloud-native architectures.
+
+WORK EXPERIENCE:
+Lead Backend Engineer | FinTech Innovations | 2020-Present
+- Architected event-driven microservices using FastAPI, Kafka, and PostgreSQL
+- Integrated multiple LLM providers (OpenAI, Anthropic, local Llama-3) with fallback logic
+- Built prompt engineering framework with versioning and A/B testing
+- Designed multi-tenant vector search with Weaviate for document retrieval
+- Mentored 4 junior engineers, established code review standards
+
+Backend Developer | EnterpriseSoft | 2018-2020
+- Developed REST APIs with Django REST Framework and PostgreSQL
+- Implemented OAuth2/JWT authentication and RBAC
+- Migrated monolith to microservices with Docker and Kubernetes
+
+EDUCATION:
+B.E. Computer Engineering, NIT Surathkal (2018)
+
+PROJECTS:
+LLM Gateway: Unified API layer for 5+ LLM providers with rate limiting, caching, and cost tracking. Processes 2M+ requests/month.
