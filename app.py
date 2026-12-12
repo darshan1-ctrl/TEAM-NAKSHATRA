@@ -18,12 +18,12 @@ st.markdown("""
     .main-header {
         font-size: 2.2rem;
         font-weight: 700;
-        color: #1a1a2e;
+        color:#f8fafc;
         margin-bottom: 0.5rem;
     }
     .sub-header {
         font-size: 1.1rem;
-        color: #4a4a6a;
+        color: #94a3b8;
         margin-bottom: 2rem;
     }
     .badge {
@@ -48,11 +48,12 @@ st.markdown("""
     .trace-ranking { background: #fef3c7; color: #92400e; }
     .trace-report { background: #dcfce7; color: #166534; }
     .report-card {
-        border: 1px solid #e5e7eb;
+        border: 1px solid #cbd5e1;
         border-radius: 8px;
         padding: 1rem;
         margin: 0.5rem 0;
-        background: #fafafa;
+        background: #f8fafc;
+        color: #0f172a;
     }
     .metric-card {
         background: white;
@@ -237,7 +238,7 @@ def render_leaderboard(results: List[Dict[str, Any]], cutoff: int):
             return "background-color: #fef3c7; color: #92400e; font-weight: 600;"
         return ""
 
-    styled = df.style.applymap(style_status, subset=["Selection Status"]).applymap(style_irrelevant, subset=["Irrelevant Experience"])
+    styled = df.style.map(style_status, subset=["Selection Status"]).map(style_irrelevant, subset=["Irrelevant Experience"])
     st.dataframe(styled, use_container_width=True, hide_index=True)
 
 def render_reports(reports: Dict[str, str]):
